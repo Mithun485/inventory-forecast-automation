@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+input/*
+output/*
+
+!input/.gitkeep
+!output/.gitkeep
+
+.env
+.vscode/
